@@ -1,0 +1,13 @@
+{
+    "name": "T12M5UI",
+    "description": "Multi-device flicker-free M5Stack UI screen templates for T12Iot",
+    "frameworks": "arduino",
+    "platforms": "espressif32",
+    "dependencies": {
+        "m5stack/M5Unified": "^0.2.5",
+        "PhilippeFouquet/T12Iot": "*"
+    },
+    "build": {
+        "extraScript": "version.py"
+    }
+}
